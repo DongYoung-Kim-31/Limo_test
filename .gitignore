@@ -1,0 +1,12 @@
+build/
+devel/
+install/
+.ros/
+*.bag
+*.bag.active
+*.log
+rviz*.cache
+__pycache__/
+*.pyc
+.vscode/
+.idea/
